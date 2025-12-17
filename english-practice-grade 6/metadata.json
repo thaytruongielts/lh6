@@ -1,0 +1,5 @@
+{
+  "name": "English Practice Hub",
+  "description": "An interactive English exercise application featuring 5 comprehensive tests with reading comprehension, grammar, and vocabulary challenges. Real-time scoring on a 10-point scale with immediate feedback on correctness without revealing answers.",
+  "requestFramePermissions": []
+}
